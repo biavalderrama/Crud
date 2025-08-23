@@ -19,7 +19,7 @@ Route::middleware('auth')->group(function () {
 
     Route::get('/admin/cursos/excluir/{id}',['as' =>'admin.cursos.excluir','uses'=>'App\Http\Controllers\admin\cursoController@excluir']);
 
-    Route::put('/admin/cursos/atualizar/{id}',['as'=>'admin.cursos.atualizar','uses'=>'App\Http\Controllers\Admin\cursoController@atualizar']);//put=atualizar, n existe no html
+    Route::put('/admin/cursos/atualizar/{id}',['as'=>'admin.cursos.atualizar','uses'=>'App\Http\Controllers\admin\cursoController@atualizar']);
 });
 
 
@@ -35,7 +35,7 @@ Route::middleware('auth')->group(function () {
 
     Route::get('/admin/alunos/excluir/{id}',['as' =>'admin.alunos.excluir','uses'=>'App\Http\Controllers\admin\alunoController@excluir']);
 
-    Route::put('/admin/alunos/atualizar/{id}',['as'=>'admin.alunos.atualizar','uses'=>'App\Http\Controllers\Admin\alunoController@atualizar']);
+    Route::put('/admin/alunos/atualizar/{id}',['as'=>'admin.alunos.atualizar','uses'=>'App\Http\Controllers\admin\alunoController@atualizar']);
 });
 
 //Login
